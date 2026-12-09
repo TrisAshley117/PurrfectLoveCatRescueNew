@@ -21,7 +21,7 @@ function App() {
       <div className="app">
         <Header NavigateCommand={NavigateToPage} />
         <div className="banner">
-          <b>Please help out cats! Click Donate Now in the top right, or send via the Venmo app: @PurrfectLoveCatRescue</b>
+          <b>Please help our rescue cats! Click Donate Now in the top right, or send via the Venmo app: @PurrfectLoveCatRescue</b>
         </div>
         <div className="Main">
           <div className="ActivePage">
