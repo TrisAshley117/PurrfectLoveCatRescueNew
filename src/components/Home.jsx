@@ -123,17 +123,7 @@ const Home = () => {
                                 <li className="SubEvent"><b>Saturday:</b> 1:30 PM - 4:30 PM</li>
                                 <li className="SubEvent"><b>Sunday:</b> 1:00 PM - 4:30 PM</li>
                             </ul>
-                        </ul>
-                        <div className='EventsHeader'>
-                            <b>Donations</b>
-                        </div>
-                        <ul className='Events'>
-                            <li className='Event'>Thank you for considering donating! You can donate using one of the below options!</li>
-                            <ul className='SubEvents'>
-                                <li className='SubEvent'>Use the Donate Button in the top right of the page to donate with Paypal (Account NOT required!)</li>
-                                <li className="SubEvent"><b>NEW: We accept donations on Venmo, direct to @Purrfectlovecatrescue in the Venmo App</b></li>
-                            </ul>
-                        </ul>
+                        </ul><br />
                         <div className="EventsHeader">
                                 <b>Social Media</b>
                         </div>
@@ -142,7 +132,7 @@ const Home = () => {
                             <ul className="SubEvents">
                                 <li className='SubEvent'><a href="https://www.facebook.com/purrfectlovecatrescue" target="_blank"><b>Facebook (Click or tap to visit!)</b></a></li>
                             </ul>
-                        </ul>
+                        </ul><br />
                         <div className="EventsHeader">
                                 <b>Contact</b>
                         </div>
