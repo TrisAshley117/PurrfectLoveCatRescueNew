@@ -118,8 +118,4 @@
         color: white;
         background-color: var(--color-primary);
     }
-
-    .HeaderButton {
-       font-size: 0.8rem;
-    }
 }

@@ -21,7 +21,7 @@ function App() {
       <div className="app">
         <Header NavigateCommand={NavigateToPage} />
         <div className="banner">
-          <b>Notice: Venmo donations through Paypal are currently not working, please direct ALL Venmo donations directly with the app. Thank you!</b>
+          <b>Want to help our cats? Click Donate Now (PayPal) in the top right, or send via the Venmo app: @PurrfectLoveCatRescue</b>
         </div>
         <div className="Main">
           <div className="ActivePage">
