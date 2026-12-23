@@ -115,7 +115,11 @@ const Home = () => {
                             <ul className="SubEvents">
                                 <li className="SubEvent">3770 Riverchase Village Ste 3 Hoover, AL 35244</li>
                                 <li className="SubEvent">Come meet & hold cats & kittens!</li>
-                                <li className="SubEvent">Adoption forms available to fill out in store</li>
+                            </ul>
+                            <li className="Event">Adoption Forms are required</li>
+                            <ul className="SubEvents">
+                                <li className="SubEvent">Print out using the button at the top right, or fill them out in store</li>
+                                <li className="SubEvent">Email adoption forms to PurrfectLoveCatRescue1@gmail.com</li>
                             </ul>
                             <li className='Event'>Adoption Hours:</li>
                             <ul className="SubEvents">

@@ -56,6 +56,9 @@
     flex-direction: row;
 }
 
+.ButtonContainer {
+}
+
 .HeaderButton {
     margin-right: 8px;
 }
@@ -117,5 +120,18 @@
     .Navigatable:active {
         color: white;
         background-color: var(--color-primary);
+    }
+
+    .ButtonContainer {
+        display: flex;
+        align-items: space-between;
+        justify-content: space-between;
+        gap: 10px;
+        width: 200px;
+    }
+
+    .HeaderButton {
+        margin-right: 0px;
+        font-size: 12px
     }
 }

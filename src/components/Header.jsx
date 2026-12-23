@@ -39,9 +39,14 @@ const Header = ({NavigateCommand}) => {
                 </div>
             </div> */}
 
-            <button className='HeaderButton' onClick={() => NavigateToDonationPage()}>
-                Donate Now
-            </button>
+            <div className='ButtonContainer'>
+                <button className='HeaderButton' onClick={() => NavigateToDonationPage()}>
+                    Adoption Form
+                </button>
+                <button className='HeaderButton' onClick={() => NavigateToDonationPage()}>
+                    Donate Now
+                </button>
+            </div>
         </div>
     )
 }
